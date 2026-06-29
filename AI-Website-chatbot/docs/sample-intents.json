@@ -1,0 +1,202 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "displayName": "Greeting",
+      "category": "greeting",
+      "priority": 10,
+      "patterns": [
+        "hello", "hi", "hey", "good morning", "good evening",
+        "good afternoon", "howdy", "whats up", "greetings", "hiya",
+        "hi there", "hello there", "hey there"
+      ],
+      "responses": [
+        "Hello! 👋 Welcome! How can I assist you today?",
+        "Hi there! Great to see you. What can I help you with?",
+        "Hey! I'm your AI assistant. What would you like to know?"
+      ],
+      "quickReplies": ["Tell me more", "Features", "Pricing", "Support"],
+      "isActive": true
+    },
+    {
+      "tag": "farewell",
+      "displayName": "Farewell",
+      "category": "farewell",
+      "priority": 10,
+      "patterns": [
+        "bye", "goodbye", "see you", "later", "take care",
+        "good night", "cya", "ttyl", "farewell", "have a good day",
+        "talk later", "gotta go", "i'm leaving"
+      ],
+      "responses": [
+        "Goodbye! Have a wonderful day! 👋",
+        "See you later! Don't hesitate to come back if you need help.",
+        "Take care! It was great chatting with you. 😊"
+      ],
+      "quickReplies": [],
+      "isActive": true
+    },
+    {
+      "tag": "thanks",
+      "displayName": "Thank You",
+      "category": "thanks",
+      "priority": 9,
+      "patterns": [
+        "thank you", "thanks", "thank u", "thx", "ty",
+        "appreciate it", "many thanks", "grateful", "cheers",
+        "thanks a lot", "thank you so much", "much appreciated"
+      ],
+      "responses": [
+        "You're very welcome! Is there anything else I can help you with?",
+        "Happy to help! 😊 Let me know if you have more questions.",
+        "Anytime! That's what I'm here for."
+      ],
+      "quickReplies": ["Ask another question", "No, thanks"],
+      "isActive": true
+    },
+    {
+      "tag": "features",
+      "displayName": "Product Features",
+      "category": "faq",
+      "priority": 8,
+      "patterns": [
+        "features", "what can you do", "capabilities", "what do you offer",
+        "tell me about features", "what is included", "product features",
+        "functionality", "what services", "what do you provide"
+      ],
+      "responses": [
+        "Our platform offers:\n✨ AI-powered conversations\n🕐 24/7 availability\n🌍 Multi-language support\n📊 Analytics dashboard\n🔌 Easy website integration\n\nWould you like to know more about any specific feature?",
+        "We offer a comprehensive chatbot suite including smart AI responses, real-time chat, analytics, and seamless website integration. What interests you most?"
+      ],
+      "quickReplies": ["Pricing", "Integration", "Get Started"],
+      "isActive": true
+    },
+    {
+      "tag": "pricing",
+      "displayName": "Pricing",
+      "category": "sales",
+      "priority": 8,
+      "patterns": [
+        "pricing", "cost", "how much", "price", "subscription",
+        "plans", "free trial", "paid plan", "charge", "fee",
+        "monthly cost", "annual plan", "enterprise pricing"
+      ],
+      "responses": [
+        "We offer flexible pricing plans:\n\n💚 Free — Up to 100 chats/month\n💙 Pro — $29/mo — Unlimited chats + AI\n💜 Enterprise — Custom pricing\n\nAll plans include a 14-day free trial! Want to get started?",
+        "Our pricing starts at $29/month for the Pro plan which includes unlimited conversations and AI responses. We also have a free tier to get you started!"
+      ],
+      "quickReplies": ["Start Free Trial", "Compare Plans", "Contact Sales"],
+      "isActive": true
+    },
+    {
+      "tag": "support",
+      "displayName": "Support",
+      "category": "support",
+      "priority": 7,
+      "patterns": [
+        "support", "help me", "problem", "issue", "bug",
+        "not working", "error", "trouble", "contact support",
+        "need help", "technical issue", "fix", "broken"
+      ],
+      "responses": [
+        "I'm here to help! 🛠️ You can:\n• Browse our docs at docs.example.com\n• Email us at support@example.com\n• Call us: +1 (555) 123-4567\n\nOr describe your issue here and I'll do my best to assist!",
+        "For support, please reach out at support@example.com or describe your issue here. Our average response time is under 2 hours."
+      ],
+      "quickReplies": ["Email Support", "Live Chat", "Documentation"],
+      "isActive": true
+    },
+    {
+      "tag": "contact",
+      "displayName": "Contact Us",
+      "category": "faq",
+      "priority": 7,
+      "patterns": [
+        "contact", "reach you", "get in touch", "phone number",
+        "email address", "office", "location", "address", "call you",
+        "how to contact", "contact information"
+      ],
+      "responses": [
+        "You can reach us through:\n\n📧 Email: hello@example.com\n📞 Phone: +1 (555) 123-4567\n💬 Live Chat: 9am-6pm EST\n📍 Office: 123 Tech St, San Francisco, CA\n\nWe'd love to hear from you!"
+      ],
+      "quickReplies": ["Send Email", "Schedule Call"],
+      "isActive": true
+    },
+    {
+      "tag": "integration",
+      "displayName": "Website Integration",
+      "category": "faq",
+      "priority": 6,
+      "patterns": [
+        "integrate", "embed", "install", "add to website",
+        "implementation", "setup", "widget", "code snippet",
+        "javascript", "how to add", "how to install"
+      ],
+      "responses": [
+        "Integrating is super easy! Add this snippet before </body>:\n\n<script src=\"https://yourapp.com/widget.js\"></script>\n\nThat's it! The chatbot appears on your site instantly. Want detailed docs?"
+      ],
+      "quickReplies": ["View Documentation", "Watch Tutorial", "Need Help?"],
+      "isActive": true
+    },
+    {
+      "tag": "about",
+      "displayName": "About Us",
+      "category": "faq",
+      "priority": 5,
+      "patterns": [
+        "about", "who are you", "what is this", "tell me about",
+        "your company", "company info", "what do you do",
+        "who made this", "background"
+      ],
+      "responses": [
+        "We're an AI-powered chatbot platform helping businesses provide instant, intelligent customer support. Founded in 2023, we serve 1,000+ businesses worldwide. 🌍",
+        "We build smart chatbot solutions combining AI with pre-trained responses to give your customers the best experience possible!"
+      ],
+      "quickReplies": ["Our Features", "Pricing", "Contact Us"],
+      "isActive": true
+    },
+    {
+      "tag": "refund",
+      "displayName": "Refund Policy",
+      "category": "faq",
+      "priority": 6,
+      "patterns": [
+        "refund", "money back", "cancel subscription", "cancellation",
+        "return", "get my money back", "refund policy", "cancel plan"
+      ],
+      "responses": [
+        "We offer a 30-day money-back guarantee on all paid plans. If you're not satisfied, contact support@example.com within 30 days of purchase for a full refund. No questions asked! 💯"
+      ],
+      "quickReplies": ["Contact Support", "Cancel Subscription"],
+      "isActive": true
+    },
+    {
+      "tag": "security",
+      "displayName": "Security",
+      "category": "faq",
+      "priority": 5,
+      "patterns": [
+        "security", "safe", "data privacy", "gdpr", "data protection",
+        "is my data safe", "encryption", "secure", "privacy policy"
+      ],
+      "responses": [
+        "Your data security is our top priority! 🔒\n• End-to-end encryption\n• GDPR compliant\n• SOC 2 certified\n• Data never sold to third parties\n• Regular security audits\n\nRead our full privacy policy at privacy.example.com"
+      ],
+      "quickReplies": ["Privacy Policy", "GDPR Info", "Contact Security Team"],
+      "isActive": true
+    },
+    {
+      "tag": "fallback",
+      "displayName": "Fallback",
+      "category": "fallback",
+      "priority": 0,
+      "patterns": ["unknown", "random", "gibberish"],
+      "responses": [
+        "I'm not sure I fully understood that. Could you rephrase your question?",
+        "Hmm, I didn't quite catch that. Could you try asking differently?",
+        "I want to help but I'm not sure what you're asking. Could you be more specific?"
+      ],
+      "quickReplies": ["Common Questions", "Talk to Human", "Start Over"],
+      "isActive": true
+    }
+  ]
+}
